@@ -29,6 +29,7 @@ Outside the User Page Store tab, the Listing Card should also show:
 Interactive Elements
 * The title is clickable, clicking on it will open the Listing Detail modal.
 * hovering over the country it ships from should show the name of the country (probably in a tooltip, not determined yet)
+* hovering over the avatar may load that user's profile and show something similar to a user card (still being determined)
 
 ## Data 
 
