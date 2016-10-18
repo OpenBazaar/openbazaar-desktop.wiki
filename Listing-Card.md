@@ -16,23 +16,41 @@ The Listing Card displays basic information about a listing. It should have the 
 * if it can ship to one of the user's addresses
 * if the Card is a paid placement (ad)
 * if the Card is NSFW, and the user has "don't show NSFW" set, the Card should be blurred or not shown (not yet determined)
+* if it has free shipping
 
 When shown in the User Page Store tab, the Listing Card should also show:
-* if it has free shipping
 * if it is pinned
 * if it is hidden
 
 Outside the User Page Store tab, the Listing Card should also show:
-* the avatar of the seller
+* the avatar of the seller (Tiny, Small for retina)
 * the country the listing ships from, if physical
-* the country the listing applies to, if service
 
 Interactive Elements
 * The title is clickable, clicking on it will open the Listing Detail modal.
 * hovering over the country it ships from should show the name of the country (probably in a tooltip, not determined yet)
 
-## View
+## Data 
 
-The Listing Card should have it's own view. The data for the view should be loaded by the parent view and stored in a collection. Each item in the collection should be used for one Listing Card.
+The following data is needed for this feature:
+* the hash of the Small Image (String)
+* the hash of the Medium Image (String)
+* the title (String)
+* the hash of the full listing (String)
+* the price (Number)
+* the currency code for the price (String, 3 character)
+* the average rating (Number)
+* the number of total reviews (Number)
+* a list of the countries the listing can ship to (Array)
+* if this is an ad (Boolean)
+* if this is NSFW (Boolean)
+* if it has free shipping (Boolean)
 
-The Listing Card should show any data it is given, it should **not** change it's behavior based context it is appearing in.
+When shown in the User Page Store tab:
+* if it is pinned (Boolean)
+* if it is hidden (Boolean)
+
+Outside the User Page Store tab (Search and Channels)
+* the hash of the tiny Avatar
+* the hash of the small Avatar
+* the country the listing ships from, if physical
