@@ -1,3 +1,5 @@
+![image](https://cloud.githubusercontent.com/assets/1584275/19492904/a3c08034-9546-11e6-9880-d111e419c5a7.png)
+
 ## Functional Requirements
 
 The Listing Details view is a modal. It should be created and shown when:
