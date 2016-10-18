@@ -10,7 +10,7 @@ In the Search Results
 
 The Listing Card displays basic information about a listing. It should have the following data:
 * the default image of the listing (Small, Medium on retina devices)
-* the title of the listing
+* the title of the listing. The title is clickable, clicking on it will open the Listing Detail modal.
 * the price of the listing
 * the average rating of the listing and the number of total reviews
 * if it can ship to one of the user's addresses
