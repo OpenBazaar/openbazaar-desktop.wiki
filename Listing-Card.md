@@ -15,10 +15,12 @@ The Listing Card displays basic information about a listing. It should have the 
 * the average rating of the listing and the number of total reviews
 * if it can ship to one of the user's addresses
 * if the Card is a paid placement (ad)
+* if the Card is NSFW, and the user has "don't show NSFW" set, the Card should be blurred or not shown (not yet determined)
 
 When shown in the User Page Store tab, the Listing Card should also show:
 * if it has free shipping
 * if it is pinned
+* if it is hidden
 
 Outside the User Page Store tab, the Listing Card should also show:
 * the avatar of the seller
