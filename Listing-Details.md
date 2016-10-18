@@ -39,3 +39,25 @@ The following elements are interactive:
 
 If the user is the owner of the listing:
 * an edit button is shown. Clicking on it opens the edit modal for this listing.
+
+## Data
+The following data is needed for this feature: 
+* the listing title (String)
+* the listing price (Number)
+* the currency code for the price (String, 3 digit)
+* the listing type (String or Number, UNKNOWN [0], PHYSICAL_GOOD[1], DIGITAL_GOOD[2], SERVICE[3], CROWD_FUND [4])
+* the listing condition (String?)
+* the item description (String)
+* the Medium hashes for all the images (String)
+* the Large hashes for all the images (String)
+* the Original hashes for all the images for zooming (String)
+* a list of the attachments (Array of Strings)
+* shipping information (Object - details still being determined)
+* the terms and condition (String)
+* the return policy (String)
+* the average review rating (Number)
+* the total number of reviews (Number)
+* whether the listing has free shipping (Boolean)
+* the reviews (details being determined)
+* the tags (Array of Strings)
+* the details on variants (Array of objects? Each variant needs a group name, variant name, inventory)
