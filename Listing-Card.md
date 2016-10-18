@@ -10,7 +10,7 @@ In the Search Results
 
 The Listing Card displays basic information about a listing. It should have the following data:
 * the default image of the listing (Small, Medium on retina devices)
-* the title of the listing. The title is clickable, clicking on it will open the Listing Detail modal.
+* the title of the listing.
 * the price of the listing
 * the average rating of the listing and the number of total reviews
 * if it can ship to one of the user's addresses
@@ -26,6 +26,10 @@ Outside the User Page Store tab, the Listing Card should also show:
 * the avatar of the seller
 * the country the listing ships from, if physical
 * the country the listing applies to, if service
+
+Interactive Elements
+* The title is clickable, clicking on it will open the Listing Detail modal.
+* hovering over the country it ships from should show the name of the country (probably in a tooltip, not determined yet)
 
 ## View
 
