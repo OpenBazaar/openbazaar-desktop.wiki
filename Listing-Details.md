@@ -1,0 +1,49 @@
+## Functional Requirements
+
+The Listing Details view is a modal. It should be created and shown when:
+* the user clicks on a Listing Card's listing link in the UserPage Store tab
+* the user clicks on a Listing Card's listing link in a Channel
+* the user clicks on a Listing Card's listing link in Search Results
+* the user enters the address of the listing in the address bar and presses the enter key
+* the user clicks on an external link with the address of the listing
+* the route for the listing is navigated to for any reason
+
+The Listing Detail modal should show the following information:
+* the listing title
+* the listing price in the user's chosen currency
+* the listing type (physical, digital, service)
+* the listing condition
+* the item description
+* the default image for the listing (Medium, Large for retina screens)
+* the other images, if any, for the listing (shown at reduced size, but loaded at Medium/Large size)
+* the attachments, if the listing is digital
+* shipping information
+* the terms and condition
+* the return policy
+* the average review rating
+* the total number of reviews
+* whether the listing has free shipping (if physical)
+* the reviews
+* the tags
+
+The following elements are interactive:
+* clicking the Buy Now button will start the purchase flow.
+* if the listing has variants, they will be shown as select lists, with the default for each variant selected.
+* if variants are out of stock, they are shown, but are grayed out and can not be selected
+* if clicked on, the small images for the listing will be shown at a larger size (still being determined)
+* the large image can be zoomed (still being determined) 
+* the Load More button will load additional reviews when clicked
+* the close button closes the modal, per the standard modal behavior
+
+If the user is the owner of the listing:
+* an edit button is shown. Clicking on it opens the edit modal for this listing.
+
+## View
+The Listing Detail modal should extend the base modal view. 
+Each review should use a review view, and be populated from a collection.
+
+## Model
+No information yet.
+
+## Template
+No information yet.
