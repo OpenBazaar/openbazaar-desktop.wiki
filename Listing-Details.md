@@ -39,13 +39,3 @@ The following elements are interactive:
 
 If the user is the owner of the listing:
 * an edit button is shown. Clicking on it opens the edit modal for this listing.
-
-## View
-The Listing Detail modal should extend the base modal view. 
-Each review should use a review view, and be populated from a collection.
-
-## Model
-No information yet.
-
-## Template
-No information yet.
