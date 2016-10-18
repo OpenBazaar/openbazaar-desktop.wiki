@@ -41,7 +41,7 @@ The following data is needed for this feature:
 * the currency code for the price (String, 3 character)
 * the average rating (Number)
 * the number of total reviews (Number)
-* a list of the countries the listing can ship to (Array)
+* a list of the countries the listing can ship to (Array of Country Codes)
 * if this is an ad (Boolean)
 * if this is NSFW (Boolean)
 * if it has free shipping (Boolean)
