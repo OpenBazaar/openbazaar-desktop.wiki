@@ -36,15 +36,3 @@ Interactive Elements
 The Listing Card should have it's own view. The data for the view should be loaded by the parent view and stored in a collection. Each item in the collection should be used for one Listing Card.
 
 The Listing Card should show any data it is given, it should **not** change it's behavior based context it is appearing in.
-
-## Model
-
-No information yet.
-
-## Template
-
-The Listing Card template should be similar to the User Card template (userShort.html).
-
-## API
-
-No information yet.
