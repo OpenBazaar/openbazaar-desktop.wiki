@@ -58,8 +58,9 @@ If the user is also the page owner, the following functionality is added:
 * the Status section
     * is a set of options that can be turned on and off.
     * the options include:
-        * active
-        * inactive
+        * all (default)
+        * published
+        * draft
         * out of stock
         * other options may be private (to be determined)
 
