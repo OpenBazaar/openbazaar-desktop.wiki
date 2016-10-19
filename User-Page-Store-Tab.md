@@ -44,13 +44,14 @@ The elements below are interactive:
     * clicking the more link expands the Category section to show the rest of the categories.
     * the section can expand up to twice it's height, after that it should get a scroll bar.
     * under the current design, there is no limit to the number of categories.
-_* the Price section (DEFERRED FEATURE - DO NOT BUILD)_
-    _* is a list of options with check boxes_
-    _* checking an option filters the listings by all the options that are checked._
-    _* clicking "select all" clears the check boxes and removes the Price filter from the listings._
-    _* how to determine the options for other fiat currencies has not been determined._
+* the Price section (DEFERRED FEATURE - DO NOT BUILD)
+    * is a list of options with check boxes
+    * checking an option filters the listings by all the options that are checked.
+    * clicking "select all" clears the check boxes and removes the Price filter from the listings.
+    * how to determine the options for other fiat currencies has not been determined.
 * the Rating section
-    * is a list of radio buttons that have ratings from 1 and up to 5.
+    * is a list of radio buttons that have ratings from 0 and up to 5."
+    * zero is the default.
     * selecting one of the options filters the list for listings with that rating or more.
 
 If the user is also the page owner, the following functionality is added:
@@ -60,7 +61,7 @@ If the user is also the page owner, the following functionality is added:
         * active
         * inactive
         * out of stock
-        * other options may be draft, private (to be determined)
+        * other options may be private (to be determined)
 
 ## Data
 The following data is needed for this feature:
