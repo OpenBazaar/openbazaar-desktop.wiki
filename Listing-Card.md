@@ -41,6 +41,7 @@ The following data is needed for this feature:
 * the price (Number)
 * the currency code for the price (String, ex AMERICAN_SAMOA)
 * the type of the listing (String UNKNOWN, PHYSICAL_GOOD, DIGITAL_GOOD, SERVICE, CROWD_FUND)
+    * UKNOWN and CROWD_FUND are not currently used.
 * the average rating (Number)
 * the number of total reviews (Number)
 * a list of the countries the listing can ship to (Array of Country Codes)
