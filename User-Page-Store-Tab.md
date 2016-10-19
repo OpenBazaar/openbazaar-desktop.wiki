@@ -5,6 +5,7 @@
 The User Page Store Tab is one of the tabs on the User Page. It should be shown when:
 * the user clicks on the store tab in the User Page.
 * the user enters an address with the store in the route (ie: /guid/store [routing is still being finalized]).
+* the user clicks on an internal link with the store in the route.
 * the user clicks on an external link with the store in the route.
 
 The User Page Store Tab should show the following information:
@@ -13,8 +14,8 @@ The User Page Store Tab should show the following information:
 
 The elements below are interactive:
 * the search input
-    * the search input allows the user to enter one or more search terms. This will use the user's currently selected 3rd party search service to return results that match within the current store.
-    * if the user is not using a 3rd party search service, the search input should be disabled.
+    * the search input allows the user to enter one or more search terms, which filter the list by those terms.
+    * search will use title, description.
 * the grid/list toggle button will switch the layout of the Listing Cards from a grid to a list of horizontal rows.
 * the width toggle button will switch the area that displays the Listing Cards from 950px to 100% of the available width of the window minus the left side controls (shipping, category, etc.) and the chat sidebar.
 * the sort by drop down will change the order of the listings when it is selected. The available options are [Price low to high, Price high to low, Name, Rating].
@@ -60,9 +61,3 @@ The following data is needed for this feature:
 
 * an array of listing objects (Array of Objects)
     * see the [Listing Card](https://github.com/OpenBazaar/openbazaar-desktop/wiki/Listing-Card) for the data needed for each Listing Card.
-    * some of the functionality may require either the full set of listings, or that information provided separately from the API. That data is:
-        * the total number of listings.
-        * the categories
-        * the types that have at least one listing (physical, digital, service). 
-* if search is used, this data may come from the search service instead. 
-* filters require either the entire set of data, which is filtered by the client, or the API (either node or search) supports those filters.
