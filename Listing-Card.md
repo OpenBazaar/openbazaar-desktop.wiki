@@ -9,26 +9,20 @@ In the Search Results
 ## Functional Requirements
 
 The Listing Card displays basic information about a listing. It should have the following data:
-* the default image of the listing (Small, Medium on retina devices)
+* the default image of the listing (Tiny/Small in row layout, Small/Medium in grid view)
 * the title of the listing.
-* the price of the listing
-* the average rating of the listing and the number of total reviews
-* if it can ship to one of the user's addresses
-* if the Card is a paid placement (ad)
-* if the Card is NSFW, and the user has "don't show NSFW" set, the Card should be blurred or not shown (not yet determined)
-* if it has free shipping
-
-When shown in the User Page Store tab, the Listing Card should also show:
-* if it is pinned
-* if it is hidden
+* the price of the listing (this will need to be converted to the user's currency).
+* the average rating of the listing and the number of total reviews.
+* if the Card is a paid placement (ad).
+* if the Card is NSFW, and the user has "don't show NSFW" set, the Card should be blurred or not shown (not yet determined).
+* if it has free shipping for the user's country.
+* if it is pinned.
 
 Outside the User Page Store tab, the Listing Card should also show:
 * the avatar of the seller (Tiny, Small for retina)
-* the country the listing ships from, if physical
 
 Interactive Elements
 * The title is clickable, clicking on it will open the Listing Detail modal.
-* hovering over the country it ships from should show the name of the country (probably in a tooltip, not determined yet)
 * hovering over the avatar may load that user's profile and show something similar to a user card (still being determined)
 
 ## Data 
@@ -57,3 +51,7 @@ Outside the User Page Store tab (Search and Channels)
 * the hash of the tiny Avatar
 * the hash of the small Avatar
 * the country the listing ships from, if physical
+
+## Backlog 
+
+* add a Edit/Copy/Delete section with buttons on hover if you are the owner.
