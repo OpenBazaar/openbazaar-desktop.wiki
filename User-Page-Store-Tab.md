@@ -56,11 +56,13 @@ If the user is also the page owner, the following functionality is added:
         * other options may be draft, private (to be determined)
 
 ## Data
-The following data is needed for this feautre:
+The following data is needed for this feature:
 
 * an array of listing objects (Array of Objects)
     * see the [Listing Card](https://github.com/OpenBazaar/openbazaar-desktop/wiki/Listing-Card) for the data needed for each Listing Card.
     * some of the functionality may require either the full set of listings, or that information provided separately from the API. That data is:
         * the total number of listings.
         * the categories
-        * the types that have at least one listing (physical, digital, service).  
+        * the types that have at least one listing (physical, digital, service). 
+* if search is used, this data may come from the search service instead. 
+* filters require either the entire set of data, which is filtered by the client, or the API (either node or search) supports those filters.
