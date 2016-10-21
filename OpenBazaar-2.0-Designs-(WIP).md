@@ -3,7 +3,7 @@
 
 This is a collection of prototypes for OpenBazaar 2.0. They are intended to give you an **idea** of how OpenBazaar 2.0 will look/function once it is released.  
 
-It's very time consuming to keep each prototype up to date with the latest design changes, so please pardon the inconsistencies and expect some details to shift around once we convert all of these features to code. 
+It is very time consuming to keep each prototype up to date with the latest design changes, so please pardon the inconsistencies and expect some details to shift around once we convert all of these features to code. 
 
 **OpenBazaar 2.0 — Edit listing interation**  
 https://invis.io/3P8Y1YAER#/196728035_Openbazaar-2-0-Page-Store-Listing-Overlay
