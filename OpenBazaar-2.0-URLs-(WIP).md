@@ -13,8 +13,8 @@ ob://`@handle|GUID`/store/listing/`slug`
 ob://`@handle|GUID`/channel  
 ob://`@handle|GUID`/channel/`category`  
 ob://`@handle|GUID`/channel/`category`/`sub-category`  
-ob://`@handle|GUID`/channel/`category-tree`/`@handle|GUID`/listing/`slug`
+ob://`@handle|GUID`/channel/`category-tree`/`@handle|GUID`/listing/`slug` (listing modal)  
 
 **Search**  
 ob://`search-api`/`keyword`?`filters`  (we need to figure out the correct structure for filters)  
-ob://`search-api`/`keyword`/`@handle|GUID`/listing/`slug`  
+ob://`search-api`/`keyword`/`@handle|GUID`/listing/`slug` (listing modal)  
