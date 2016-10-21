@@ -7,7 +7,7 @@ ob://`@handle|GUID`/reputation
 
 **Store**  
 ob://`@handle|GUID`/store  
-ob://`@handle|GUID`/store/listing/`slug` 
+ob://`@handle|GUID`/store/listing/`slug` (listing modal)  
 
 **Channel**  
 ob://`@handle|GUID`/channel  
