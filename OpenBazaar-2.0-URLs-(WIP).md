@@ -9,7 +9,7 @@ ob://`@handle|GUID`/reputation
 ob://`@handle|GUID`/store  
 ob://`@handle|GUID`/store/`slug` (listing modal)
 
-_(from Rob => In the designs, for a listing you have @themes/listing/<slug>. I think it might be safer to stick to that or possibly to @themes/store/listing/<slug>. Otherwise, if we ever wanted to have any other store based link, we wouldn't be able to. For example, we couldn't do @themes/store/category/shoes because there's an edge case that someone has a listing with a slug of category (it would be weird, but possible)_
+_(from Rob => In the designs, for a listing you have @themes/listing/\<slug\>. I think it might be safer to stick to that or possibly to @themes/store/listing/\<slug\>. Otherwise, if we ever wanted to have any other store based link, we wouldn't be able to. For example, we couldn't do @themes/store/category/shoes because there's an edge case that someone has a listing with a slug of category (it would be weird, but possible)_
 
 **Channel**  
 ob://`@handle|GUID`/channel  
