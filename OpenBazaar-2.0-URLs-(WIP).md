@@ -1,3 +1,5 @@
+<img src="http://i.imgur.com/D98Rh5A.png" width="100px" />
+
 **Page**  
 ob://`@handle|GUID`  
 ob://`@handle|GUID`/about      
