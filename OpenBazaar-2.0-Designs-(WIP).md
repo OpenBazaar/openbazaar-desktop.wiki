@@ -1,4 +1,4 @@
-<img src="http://i.imgur.com/D98Rh5A.png" width="100px" />
+<a href="https://openbazaar.org"><img src="http://i.imgur.com/D98Rh5A.png" width="100px" /></a>
 ## Prototypes  
 
 This is a collection of prototypes for OpenBazaar 2.0. They are intended to **give you an idea** of how OpenBazaar 2.0 will look/function once it is released.  
@@ -46,3 +46,8 @@ https://invis.io/UC81WIAXS#/175963954_Openbazaar-2-0-Chat
 
 **OpenBazaar.org Redesign**    
 https://invis.io/SG8KLR7D2#/187721360_Openbazaar-Websiteaa 
+
+
+***  
+**Mike Wolf**   
+[@thee_wolf](https://twitter.com/@thee_wolf)
