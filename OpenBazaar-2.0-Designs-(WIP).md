@@ -1,4 +1,4 @@
-![](https://cdn.pbrd.co/images/hMSBfFmOi.png)
+<img src="http://i.imgur.com/D98Rh5A.png" width="100px" />
 ## Prototypes  
 
 This is a collection of prototypes for OpenBazaar 2.0. They are intended to **give you an idea** of how OpenBazaar 2.0 will look/function once it is released.  
