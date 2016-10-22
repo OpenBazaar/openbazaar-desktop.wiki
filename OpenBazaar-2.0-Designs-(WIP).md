@@ -14,6 +14,9 @@ https://invis.io/MN8WX2BU2#/196013031_Openbazaar-2-0-Splash-Screen
 **OpenBazaar 2.0 — 3rd Party Search (in-client)**   
 https://invis.io/DS8QZO0QT#/192113348_Openbazaar-2-0-Page-Followers  
 
+**OpenBazaar 2.0 ― Channel**
+https://projects.invisionapp.com/share/XN7W11628#/screens
+
 **OpenBazaar 2.0 — Channel w/ listing detail overlay**  
 https://invis.io/2T8QA8WVR#/188136251_Openbazaar-2-0-Page-Channel-Unsubscribe   
 
