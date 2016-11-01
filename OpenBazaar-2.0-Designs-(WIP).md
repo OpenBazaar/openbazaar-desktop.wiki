@@ -44,9 +44,6 @@ https://invis.io/43840KEKF#/177406791_Openbazaar-2-0-Settings-General
 **OpenBazaar 2.0 — User Page**    
 https://invis.io/CR7R2SC7T#/169154556_Openbazaar-2-0-Page-Store  
 
-**OpenBazaar 2.0 — Wallet**   
-https://invis.io/S482I04U6#/176459703_Openbazaar-2-0-Wallet-2-Hidden  
-
 **OpenBazaar 2.0 — Chat**    
 https://invis.io/UC81WIAXS#/175963954_Openbazaar-2-0-Chat  
 
