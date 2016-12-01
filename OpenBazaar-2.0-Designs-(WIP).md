@@ -8,11 +8,11 @@ It is very time consuming to keep each prototype up to date with the latest desi
 🆕 &nbsp;**OpenBazaar 2.0 - User Navigation (Saved Pages, Wallet, Notifications, Navigation)**
 https://invis.io/BD94VCXQT#/200832454_Openbazaar-2-0-Address-Bar
 
+🆕 &nbsp;**OpenBazaar 2.0 — Onboarding**  
+https://invis.io/MN8WX2BU2#/196013031_Openbazaar-2-0-Splash-Screen  
+
 **OpenBazaar 2.0 — Edit listing interaction**  
 https://invis.io/3P8Y1YAER#/196728035_Openbazaar-2-0-Page-Store-Listing-Overlay
-
-**OpenBazaar 2.0 — Onboarding**  
-https://invis.io/MN8WX2BU2#/196013031_Openbazaar-2-0-Splash-Screen  
 
 **OpenBazaar 2.0 — 3rd Party Search (in-client)**   
 https://invis.io/DS8QZO0QT#/192113348_Openbazaar-2-0-Page-Followers  
