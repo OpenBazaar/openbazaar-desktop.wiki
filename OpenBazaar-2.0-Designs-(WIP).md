@@ -5,6 +5,9 @@ This is a collection of prototypes for OpenBazaar 2.0. They are intended to **gi
 
 It is very time consuming to keep each prototype up to date with the latest design changes, so please pardon the inconsistencies and expect some details to shift around once we convert all of these features to code. 
 
+🆕 &nbsp;**OpenBazaar 2.0 - Customize Page
+https://invis.io/RC9Q3H5X8#/211100557_Openbazaar-2-0-Page-Store
+
 🆕 &nbsp;**OpenBazaar 2.0 - User Navigation (Saved Pages, Wallet, Notifications, Navigation)**
 https://invis.io/BD94VCXQT#/200832454_Openbazaar-2-0-Address-Bar
 
