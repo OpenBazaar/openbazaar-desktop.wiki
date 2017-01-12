@@ -5,6 +5,9 @@ This is a collection of prototypes for OpenBazaar 2.0. They are intended to **gi
 
 It is very time consuming to keep each prototype up to date with the latest design changes, so please pardon the inconsistencies and expect some details to shift around once we convert all of these features to code. 
 
+🆕 &nbsp;**OpenBazaar 2.0 - Store Settings**
+https://invis.io/Y49ZC3MVP#/213850212_Openbazaar-2-0-Settings-Store-Empty
+
 🆕 &nbsp;**OpenBazaar 2.0 - Connection Failed**
 https://invis.io/JH9T70JVX#/212023323_Openbazaar-2-0-Servers-Not-Connected
 
