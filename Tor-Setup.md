@@ -26,9 +26,11 @@ Windows c:\\Tor Browser\Browser\TorBrowser\Data\Tor
 Mac ~/Library/Application Support/TorBrowser-Data/Tor
 
 7. In the torrc file, add these lines:
+```
 ControlPort 9051
 CookieAuthentication 0
 HashedControlPassword 16:BCF18231EF73AA2360B9407F006633D54437D2F8EA9359C80122B0CAB0
+```
 
 On the HashedControlPassword line, use the generated hash you copied in step 5. When you are done save the file.
 
