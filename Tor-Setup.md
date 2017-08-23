@@ -1,29 +1,29 @@
 If you want to use Tor with OpenBazaar, there are a few steps that are needed to set it up properly.
 
-Steps with a \*\* are not needed on Linux, but if you skip them your Tor installation will not be fully secure. 
-
 Windows paths assume you are using the C drive. Replace C with the correct letter if a different drive is your primary hard drive.
 
 1. Downloaded Tor browser installer
 
 2. Install the Tor browser bundle
 
-3. \*\*Open a command/console window and navigate to the location of the Tor executable.
+**(If you are a Linux user, you can skip to step 8 if you have not (and don't want to) set a Tor password.)**
+
+3. Open a command/console window and navigate to the location of the Tor executable.
 * Windows: c:\\Tor Browser\Browser\TorBrowser\Tor 
 * Mac: /Applications/TorBrowser.app/Contents/MacOS/
 
-4. \*\*In the command window enter.
+4. In the command window enter.
 * Windows: tor --hash-password enterpasswordhere | more (| more is required on Windows to output the hash)
 * Mac: ./tor.real --hash-password enterpasswordhere
 
-5. \*\*You should see an output like 16:BCF18231EF73AA2360B9407F006633D54437D2F8EA9359C80122B0CAB0
+5. You should see an output like 16:BCF18231EF73AA2360B9407F006633D54437D2F8EA9359C80122B0CAB0
 Copy that output. Also copy the password you used to generate it. You may want to paste both into a text editor so you can use them in later steps.
 
-6. \*\*Open your torrc file in a text editor.
+6. Open your torrc file in a text editor.
 * Windows: c:\\Tor Browser\Browser\TorBrowser\Data\Tor
 * Mac: ~/Library/Application Support/TorBrowser-Data/Tor
 
-7. \*\*In the torrc file, add these lines:
+7. In the torrc file, add these lines:
 ```
 ControlPort 9051
 CookieAuthentication 0
