@@ -6,7 +6,7 @@ Windows paths assume you are using the C drive. Replace C with the correct lette
 
 2. Install the Tor browser bundle
 
-**(If you are a Linux user and you have not (and don't want to) set a Tor password, you can skip to step.)**
+**(If you are a Linux user and you have not (and don't want to) set a Tor password, you can skip to step 8.)**
 
 3. Open a command/console window and navigate to the location of the Tor executable.
 * Windows: c:\\Tor Browser\Browser\TorBrowser\Tor 
