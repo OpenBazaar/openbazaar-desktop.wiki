@@ -25,7 +25,6 @@ Copy that output. Also copy the password you used to generate it. You may want t
 
 7. In the torrc file, add these lines:
 ```
-ControlPort 9051
 CookieAuthentication 0
 HashedControlPassword 16:BCF18231EF73AA2360B9407F006633D54437D2F8EA9359C80122B0CAB0
 ```
