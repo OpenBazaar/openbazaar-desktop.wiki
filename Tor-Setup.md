@@ -10,7 +10,7 @@ Windows paths assume you are using the C drive. Replace C with the correct lette
 
 3. Open a command/console window and navigate to the location of the Tor executable.
 * Windows: c:\\Tor Browser\Browser\TorBrowser\Tor 
-* Mac: /Applications/TorBrowser.app/Contents/MacOS/
+* Mac: /Applications/TorBrowser.app/Contents/MacOS/Tor
 
 4. In the command window enter.
 * Windows: tor --hash-password enterpasswordhere | more (| more is required on Windows to output the hash)
