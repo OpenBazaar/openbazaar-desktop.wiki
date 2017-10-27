@@ -37,4 +37,6 @@ On the HashedControlPassword line, use the generated hash you copied in step 5. 
 
 10. Run the OpenBazaar application. It will detect that Tor was running. Check the Use Tor box. If you created a password in step 4, enter the unhashed version into the Tor Password field. Click Save. It should connect to the server. Make sure you see the Tor symbol on the right side of the address bar in the OpenBazaar app.
 
+[You can watch a video guide to setting up OpenBazaar to use Tor on Windows here.](https://www.youtube.com/watch?v=3taNePaXFoE&feature=youtu.be)
+
 
